@@ -1,0 +1,8 @@
+python == 3.13.12
+numpy
+pandas
+matplotlib
+jupyter
+ipykernel
+pytest
+testbook
