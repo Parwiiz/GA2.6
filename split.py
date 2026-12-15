@@ -31,7 +31,7 @@ def split_data(X, Y, proportions, rng = None):
         rng = np.random.default_rng()
     indices = rng.permutation(len(X))
 
-    split_indices = [round(proportions[0] * len(indices)), round((proportions[0] + proportions[1]) * len(indices)), round((proportions[0] + proportions[1] + proportions[2]) * len(indices))]
+    split_indices = [round(proportions[0] * len(indices)), round((proportions[0] + proportions[1]) * len(indices))]
 
     # Create shuffled training, validation and test sets
     train_indices, val_indices, test_indices = np.split(indices, split_indices)
